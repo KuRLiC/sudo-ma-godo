@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|c:\\users\\paolotreu\\source\\repos\\sudo-ma-godo\\godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|solutionrelative:godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|c:\\users\\paolotreu\\source\\repos\\sudo-ma-godo\\godo-service\\godomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|solutionrelative:godo-service\\godomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|c:\\users\\paolotreu\\source\\repos\\sudo-ma-godo\\godo-service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|solutionrelative:godo-service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|c:\\users\\paolotreu\\source\\repos\\sudo-ma-godo\\godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|solutionrelative:godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|c:\\users\\paolotreu\\source\\repos\\sudo-ma-godo\\godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B12E0BFA-FF4E-49AC-86C6-472BE51D4BD4}|godo-service\\godo.csproj|solutionrelative:godo-service\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,58 +22,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\MainForm.cs",
-              "RelativeDocumentMoniker": "godo-service\\MainForm.cs",
-              "ToolTip": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\MainForm.cs [Design]",
-              "RelativeToolTip": "godo-service\\MainForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T08:46:54.929Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\MainForm.cs",
               "RelativeDocumentMoniker": "godo-service\\MainForm.cs",
               "ToolTip": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\MainForm.cs",
               "RelativeToolTip": "godo-service\\MainForm.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAYwDgAAABQAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwA8AAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T08:38:52.542Z",
+              "WhenOpened": "2025-11-06T16:28:48.4Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\Program.cs",
               "RelativeDocumentMoniker": "godo-service\\Program.cs",
               "ToolTip": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\Program.cs",
               "RelativeToolTip": "godo-service\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAUwA8AAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T08:30:47.88Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T16:25:01.856Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "GodoManager.cs",
               "DocumentMoniker": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\GodoManager.cs",
               "RelativeDocumentMoniker": "godo-service\\GodoManager.cs",
               "ToolTip": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\GodoManager.cs",
               "RelativeToolTip": "godo-service\\GodoManager.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAA1wDkAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T08:24:39.566Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-06T16:24:54.964Z"
             }
           ]
         }

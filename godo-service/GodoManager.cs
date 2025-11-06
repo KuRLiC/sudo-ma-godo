@@ -1,14 +1,24 @@
 ﻿
+using Microsoft.VisualBasic.Devices;
 using System.Net.Sockets;
 using System.Reflection.Metadata;
 
 namespace godo_service
 {
-    public class GodoManager
+    public class GodoManager : IDisposable
     {
         public const int PORT = 55667;
 
         private TcpListener _listener = null;
+
+        public GodoManager()
+        {
+        }
+        public void Dispose()
+        {
+            Stop();
+        }
+
         public void Start()
         {
             if (_listener == null)
@@ -70,7 +80,7 @@ namespace godo_service
                     FileName = command.Command,
                     Arguments = args,
                     UseShellExecute = false,
-                    //CreateNoWindow = true
+                    CreateNoWindow = command.CreateNoWindow,
                 });
                 process.WaitForExit();
                 OnCommandFinished?.Invoke(instanceId, command, process.ExitCode);
@@ -105,6 +115,8 @@ namespace godo_service
     {
         public string Command { get; set; }
         public List<string> Args { get; set; } = new List<string>();
+
+        public bool CreateNoWindow { get; set; } = false;
 
         public void AddArg(object value)
         {

@@ -33,7 +33,7 @@ namespace godo_service
                 }
             }
 
-            if (!IsElevated())
+            if (!IsElevated() && !args.Contains("/skipadmin"))
             {
                 return RunAsAdmin() ? 0 : 1;
             }

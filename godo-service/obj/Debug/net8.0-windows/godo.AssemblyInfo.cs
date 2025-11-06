@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("godo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20fd8a06e8ff9ab441a97c22c900696e15dfabfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("godo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("godo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
