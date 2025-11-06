@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5kJMDRTLJAM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PaoloTreu\\source\\repos\\sudo-ma-godo\\godo-service\\godo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PaoloTreu\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
